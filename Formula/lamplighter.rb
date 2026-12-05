@@ -5,13 +5,13 @@
 class Lamplighter < Formula
   desc "Lamplighter: run a Lantern node that helps people around internet censorship"
   homepage "https://lamplighter.lantern.io"
-  version "0.0.252"
+  version "0.0.256"
   license "GPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.252/lantern-box_0.0.252_darwin_amd64.tar.gz"
-      sha256 "ba72aeec77ffb57f51f57123b13ea15f9425ff50b69037f5feb902b4556d1b82"
+      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.256/lantern-box_0.0.256_darwin_amd64.tar.gz"
+      sha256 "6a33415681dbeee57b1708baa149f3f4bd1872f6a0b6933b3c9123563d1325ec"
 
       define_method(:install) do
         bin.install "lantern-box"
@@ -19,8 +19,8 @@ class Lamplighter < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.252/lantern-box_0.0.252_darwin_arm64.tar.gz"
-      sha256 "252e3622a5959487dfbf712aab27780147e6862f7465176957e73f7512c13a09"
+      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.256/lantern-box_0.0.256_darwin_arm64.tar.gz"
+      sha256 "437635de6df50011b7d4f31f1dd5651f87822efe71e1138ed14e59e70a7c59b4"
 
       define_method(:install) do
         bin.install "lantern-box"
@@ -31,16 +31,16 @@ class Lamplighter < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.252/lantern-box_0.0.252_linux_amd64.tar.gz"
-      sha256 "3b6553cb75e6787c9962aa607c056e04ad3d5d6299286164aaddd356c6b49c00"
+      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.256/lantern-box_0.0.256_linux_amd64.tar.gz"
+      sha256 "f92ca2da6702f6f169fde41bc6f50fa315d107b57e1208334ea9224aab3d6e33"
       define_method(:install) do
         bin.install "lantern-box"
         bin.install_symlink bin/"lantern-box" => "lamplighter"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.252/lantern-box_0.0.252_linux_arm64.tar.gz"
-      sha256 "e1773053c48ce8aafa3603a7fdb0a2df57b4ebe04dcf7787154d70465ea84fbb"
+      url "https://github.com/getlantern/lantern-box/releases/download/v0.0.256/lantern-box_0.0.256_linux_arm64.tar.gz"
+      sha256 "0d5c501edd09f58e044d3de4889d16413de66175f3207379eb7894ad247f0e5e"
       define_method(:install) do
         bin.install "lantern-box"
         bin.install_symlink bin/"lantern-box" => "lamplighter"
